@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENAI GPT</title>
+
+    <!-- Favicon do robô -->
+    <link rel="icon" href="img/SENAI-AI 1.png" type="image/png">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Font Awesome (ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+        crossorigin="anonymous">
+</head>
+
+<body class="dark-mode">
+    <main>
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <!-- Histórico de conversas (futuro) -->
+        </div>
+
+        <!-- Área do chat -->
+        <section class="chat">
+            <img src="img/SENAI-AI 1.png" alt="Robô SENAI GPT">
+            <h1>SENAI GPT</h1>
+
+            <!-- Campo de pergunta -->
+            <form class="pergunta">
+                <input type="text" name="prompt" id="prompt" placeholder="Pergunte algo...">
+                <button type="button" id="capture" aria-label="Capturar áudio">
+                    <i class="fas fa-microphone"></i>
+                </button>
+            </form>
+
+            <img src="img/senai_logo.png" alt="Logo do SENAI">
+        </section>
+
+        <!-- Botão Dark / Light Mode -->
+        <button id="toggle-mode" aria-label="Alternar modo escuro">
+            <i class="fas fa-moon"></i>
+        </button>
+    </main>
+
+    <!-- Script -->
+    <script src="index.js"></script>
+</body>
+
+</html>

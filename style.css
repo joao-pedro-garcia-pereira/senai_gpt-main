@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body{
+    font-family: 'Inter', sans-serif;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* LAYOUT */
+main{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+.sidebar{
+    width: 60px;
+    background-color: #dd203c;
+}
+
+.chat{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TEXTO */
+h1{
+    font-size: 96px;
+    font-weight: bold;
+    margin: 40px 0;
+}
+
+/* INPUT */
+.pergunta{
+    display: flex;
+    margin: 15vh 0;
+}
+
+input{
+    width: 800px;
+    font-size: 24px;
+    border: none;
+    border-bottom: solid 1px #272727;
+    outline: none;
+    padding: 10px 0;
+    background-color: transparent;
+    transition: background-color 0.5s, color 0.5s, border 0.5s;
+}
+
+/* BOTÕES */
+button{
+    background-color: #dd203c;
+    padding: 20px 25px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* BOTÃO DARK MODE */
+#toggle-mode{
+    width: 60px;
+    height: 60px;
+    margin: 20px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* ===================== */
+/* 🌙 DARK MODE */
+/* ===================== */
+body.dark-mode {
+    background-color: #272727;
+    color: #ffffff;
+}
+
+body.dark-mode input{
+    background-color: transparent;
+    color: #ffffff;
+    border-bottom: solid 1px #ffffff;
+}
+
+/* ===================== */
+/* ☀️ LIGHT MODE */
+/* ===================== */
+body.light-mode {
+    background-color: #ffffff;
+    color: #272727;
+}
+
+body.light-mode input{
+    background-color: transparent;
+    color: #272727;
+    border-bottom: solid 1px #272727;
+}
